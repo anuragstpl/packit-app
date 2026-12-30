@@ -226,8 +226,9 @@ impl Level {
             None => seed_of(&format!("level:{n}")),
         };
         let mut r = Rng::new(seed);
-        for _attempt in 0..400 {
-            let dims = *r.pick(t.dims);
+        for attempt in 0..400 {
+            // The first three levels step up in size; after that, any of the tier's sizes.
+            let dims = if date.is_none() && (1..=3).contains(&n) && attempt < 200 { t.dims[(n - 1) as usize] } else { *r.pick(t.dims) };
             let cut = cut(dims, t.min, t.max, &mut r);
             if cut.len() < 2 || cut.len() > 16 || !cut.iter().all(|p| connected(p)) {
                 continue;
