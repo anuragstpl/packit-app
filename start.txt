@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.anuragstpl.packit/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.anuragstpl.packit/.MainActivity
+TotalTime: 3001
+WaitTime: 3024
+Complete

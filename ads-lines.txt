@@ -1,0 +1,20 @@
+12-30 11:08:37.394  1487  3026 W gle.android.gms: Long monitor contention with owner binder:1487_6 (3201) at void com.google.android.gms.ads.identifier.settings.b.j()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0) waiters=0 in java.lang.String com.google.android.gms.ads.identifier.settings.b.e() for 537ms
+12-30 11:08:37.533   535  3305 D SystemServerTimingAsync: ssm.onCompletedEventUser-0_{|Unlocked|}_com.android.server.adservices.AdServicesManagerService$Lifecycle
+12-30 11:08:37.533   535  3305 V SystemServerTimingAsync: ssm.onCompletedEventUser-0_{|Unlocked|}_com.android.server.adservices.AdServicesManagerService$Lifecycle took to complete: 0ms
+12-30 11:08:38.049  1066  1343 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-30 11:08:38.049  1066  1343 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-30 11:08:38.859  1066  1343 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-30 11:08:38.860  1066  1343 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-30 11:08:39.156  1133  1395 I IPCThreadState: oneway function results for code 2 on binder at 0x7d192a923120 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-30 11:08:39.521  3130  3585 I Ads     : This request is sent from a test device.
+12-30 11:08:39.602  1066  1343 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-30 11:08:39.602  1066  1343 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-30 11:08:39.946  3130  3592 W Ads     : Invoke Firebase method getInstance error.
+12-30 11:08:39.946  3130  3592 W Ads     : The Google Mobile Ads SDK will not integrate with Firebase. Admob/Firebase integration requires the latest Firebase SDK jar, but Firebase SDK is either missing or out of date
+12-30 11:08:39.951  3130  3585 I Ads     : This request is sent from a test device.
+12-30 11:08:40.079  3130  3585 I Ads     : This request is sent from a test device.
+12-30 11:08:40.566  3130  3630 W uragstpl.packit: Long monitor contention with owner gads-4 (3627) at void com.google.android.gms.internal.ads.zzaxj.zza()(com.google.android.gms:play-services-ads@@24.4.0:33) waiters=0 in void com.google.android.gms.internal.ads.zzaxj.zza() for 611ms
+12-30 11:08:40.567  3130  3645 W uragstpl.packit: Long monitor contention with owner gads-4 (3627) at void com.google.android.gms.internal.ads.zzaxj.zza()(com.google.android.gms:play-services-ads@@24.4.0:33) waiters=1 in void com.google.android.gms.internal.ads.zzaxj.zza() for 483ms
+12-30 11:08:40.792  1487  2787 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-30 11:08:40.812  1487  2787 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-30 11:08:41.149  1066  1343 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
